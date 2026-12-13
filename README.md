@@ -45,7 +45,7 @@ I am an AI Engineer in the making — currently pursuing a **BS in Data Science 
 
 My engineering philosophy is rooted in building **systems that leave the notebook** — not just training a model, but making it reproducible, testable, containerized, and deployable. I approach every project with a product mindset: who uses this, why it matters, and how it performs under real-world conditions.
 
-I recently shipped an end-to-end MLOps pipeline — **DVC → MLflow → Docker → GitHub Actions CI/CD → AWS EC2** — that automatically reproduces, tests, promotes, and redeploys a model on every push. Alongside that, I've built and deployed a multilingual **RAG meeting assistant** (Whisper / Sarvam AI, Groq, LangChain, ChromaDB) and a **LangGraph blog-writing agent**, and I've worked through agentic RAG patterns (CRAG, Self-RAG), the Model Context Protocol, and LLM observability with LangSmith — now adding RAGAS evaluation.
+I recently shipped an end-to-end MLOps pipeline — **DVC → MLflow → Docker → GitHub Actions CI/CD → AWS EC2** — that automatically reproduces, tests, promotes, and redeploys a model on every push. Alongside that, I've built and deployed a multilingual **RAG meeting assistant** (Whisper / Sarvam AI, Groq, LangChain, ChromaDB) and a **LangGraph blog-writing agent**, and I've worked through agentic RAG patterns (CRAG, Self-RAG), the Model Context Protocol, and LLM observability with LangSmith. I'm now studying RAG evaluation (RAGAS, DeepEval) and guardrails (NeMo Guardrails), with the next step being to apply them to my own projects.
 
 <br/>
 
@@ -80,6 +80,8 @@ Internship  ·  Full Time  ·  Remote  ·  Hybrid  ·  Bhopal  ·  Pan-India
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-2E6F6F?style=flat-square) ![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white) ![Sarvam AI](https://img.shields.io/badge/Sarvam_AI-F97316?style=flat-square) ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white) ![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square)
 
+**Currently learning:** `NeMo Guardrails` · `RAGAS` · `DeepEval` · `mem0` · `Reranking`
+
 ### MLOps, Cloud & Tooling
 [![DevOps](https://skillicons.dev/icons?i=aws,docker,git,github,githubactions,linux,vscode&theme=dark)](https://skillicons.dev)
 
@@ -102,8 +104,10 @@ Internship  ·  Full Time  ·  Remote  ·  Hybrid  ·  Bhopal  ·  Pan-India
 | MLOps & Deployment | ██████████░ Proficient | DVC, MLflow, DagsHub, Docker, GitHub Actions CI/CD, AWS S3/EC2, Model Registry & Promotion |
 | Speech & Multilingual AI | █████████░░ Proficient | Whisper (local, CUDA), Sarvam AI (Hindi/Hinglish), FFmpeg audio processing |
 | MCP Protocol | █████████░░ Proficient | Model Context Protocol — Architecture, Local/Remote Servers, MCP Clients |
-| Advanced RAG | █████████░░ Proficient | CRAG (Corrective RAG), Self-RAG, RAG using LangGraph · RAGAS Evaluation (in progress) |
+| Advanced RAG | █████████░░ Proficient | CRAG (Corrective RAG), Self-RAG, RAG using LangGraph · Reranking and vectorless RAG (studied) · RAGAS Evaluation (in progress) |
 | LLM Observability | █████████░░ Proficient | LangSmith — Tracing, Monitoring, Agent Debugging, Evaluation |
+| LLM Evals & Guardrails | █████░░░░░░ Learning | RAGAS, DeepEval, LLM-as-a-judge, NeMo Guardrails (input/output rails, PII) — studied; applying to my projects next |
+| Agent Memory | █████░░░░░░ Learning | Short-term vs long-term memory, mem0 — studied |
 | Unsupervised Learning | ███████████ Expert | KMeans, DBSCAN, GMM, Hierarchical Clustering, t-SNE |
 | Data Engineering | ██████████░ Advanced | Pandas, NumPy, Feature Engineering, EDA, Imbalanced Data |
 | SQL & Analytics | ███████████ Expert | Window Functions, CTEs, Correlated Subqueries, psycopg2, PostgreSQL |
@@ -353,15 +357,19 @@ current_focus:
     - "BlogForge — LangGraph blog-writing agent, live ✅"
     - "FastAPI for ML ✅"
 
+  studied_recently:
+    - "NeMo Guardrails — input/output rails, PII detection"
+    - "RAG evaluation — RAGAS, DeepEval, LLM-as-a-judge"
+    - "Reranking, vectorless RAG, agent memory (mem0), LLM gateways"
+
   building:
-    - "RAG evaluation (RAGAS) for the AI Video & Meeting Assistant"
-    - "Real Estate Price Predictor — Streamlit deployment"
+    - "Guardrails + RAG evaluation (RAGAS / DeepEval) for the AI Video & Meeting Assistant"
+    - "Security notes for my projects (prompt injection, RAG poisoning, tool permissions)"
 
   next:
     - "Interview preparation — DSA + ML/GenAI fundamentals"
     - "An agentic project with a measured evaluation set"
     - "Fine-Tuning Transformers — GPT/BERT on HuggingFace"
-    - "LLM Evaluation — G-Eval + LLM-as-a-Judge"
 
   open_to:
     - "AI Engineer · GenAI Developer · MLOps Engineer · LLM Engineer"
