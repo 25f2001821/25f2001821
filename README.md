@@ -45,7 +45,7 @@ I am an AI Engineer in the making — currently pursuing a **BS in Data Science 
 
 My engineering philosophy is rooted in building **systems that leave the notebook** — not just training a model, but making it reproducible, testable, containerized, and deployable. I approach every project with a product mindset: who uses this, why it matters, and how it performs under real-world conditions.
 
-I recently shipped an end-to-end MLOps pipeline — **DVC → MLflow → Docker → GitHub Actions CI/CD → AWS EC2** — that automatically reproduces, tests, promotes, and redeploys a model on every push. Alongside that, I've built and deployed a multilingual **RAG meeting assistant** (Whisper / Sarvam AI, Groq, LangChain, ChromaDB) and a **LangGraph blog-writing agent**, and I've worked through agentic RAG patterns (CRAG, Self-RAG), the Model Context Protocol, and LLM observability with LangSmith. I'm now studying RAG evaluation (RAGAS, DeepEval) and guardrails (NeMo Guardrails), with the next step being to apply them to my own projects.
+My latest project is **[YT Comment Analyzer](https://github.com/25f2001821/YT-Comment-Analyzer)**, a Chrome extension that turns YouTube comments into sentiment insights and an AI-written creator report, backed by a DVC and MLflow pipeline, Docker and AWS. Before it, I built an MLOps pipeline with **GitHub Actions CI/CD** that redeploys a model to AWS EC2 on every push. I've also built and deployed a multilingual **RAG meeting assistant** (Whisper / Sarvam AI, Groq, LangChain, ChromaDB) and a **LangGraph blog-writing agent**, and I've worked through agentic RAG patterns (CRAG, Self-RAG), the Model Context Protocol, and LLM observability with LangSmith. I'm now studying RAG evaluation (RAGAS, DeepEval) and guardrails (NeMo Guardrails), with the next step being to apply them to my own projects.
 
 <br/>
 
@@ -76,7 +76,7 @@ Internship  ·  Full Time  ·  Remote  ·  Hybrid  ·  Bhopal  ·  Pan-India
 ### ML, Deep Learning & GenAI
 [![ML](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark)](https://skillicons.dev)
 
-![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-E5A500?style=flat-square&logo=huggingface&logoColor=black)
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat-square) ![LightGBM](https://img.shields.io/badge/LightGBM-2E7D32?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-E5A500?style=flat-square&logo=huggingface&logoColor=black)
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-2E6F6F?style=flat-square) ![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white) ![Sarvam AI](https://img.shields.io/badge/Sarvam_AI-F97316?style=flat-square) ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white) ![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square)
 
@@ -85,7 +85,7 @@ Internship  ·  Full Time  ·  Remote  ·  Hybrid  ·  Bhopal  ·  Pan-India
 ### MLOps, Cloud & Tooling
 [![DevOps](https://skillicons.dev/icons?i=aws,docker,git,github,githubactions,linux,vscode&theme=dark)](https://skillicons.dev)
 
-![DVC](https://img.shields.io/badge/DVC-13ADC7?style=flat-square&logo=dvc&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) ![DagsHub](https://img.shields.io/badge/DagsHub-00A88F?style=flat-square) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![DVC](https://img.shields.io/badge/DVC-13ADC7?style=flat-square&logo=dvc&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) ![DagsHub](https://img.shields.io/badge/DagsHub-00A88F?style=flat-square) ![Chrome Extensions](https://img.shields.io/badge/Chrome_Extensions-4285F4?style=flat-square&logo=googlechrome&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 </div>
 
@@ -101,7 +101,7 @@ Internship  ·  Full Time  ·  Remote  ·  Hybrid  ·  Bhopal  ·  Pan-India
 | Deep Learning | ██████████░ Advanced | ANN, CNN, RNN, LSTM, GRU, Transformers, Attention Mechanisms, Encoder-Decoder |
 | Generative AI & LLMs | ██████████░ Proficient | LangChain, Prompt Engineering, RAG Pipelines, Contextual Compression, Multi-query, MMR |
 | Agentic AI | █████████░░ Proficient | LangGraph, Sequential/Parallel/Conditional/Iterative Workflows, HITL, Memory, Tool-Use |
-| MLOps & Deployment | ██████████░ Proficient | DVC, MLflow, DagsHub, Docker, GitHub Actions CI/CD, AWS S3/EC2, Model Registry & Promotion |
+| MLOps & Deployment | ██████████░ Proficient | DVC, MLflow, DagsHub, Docker, GitHub Actions CI/CD, AWS S3/ECR/EC2, Model Registry & Promotion |
 | Speech & Multilingual AI | █████████░░ Proficient | Whisper (local, CUDA), Sarvam AI (Hindi/Hinglish), FFmpeg audio processing |
 | MCP Protocol | █████████░░ Proficient | Model Context Protocol — Architecture, Local/Remote Servers, MCP Clients |
 | Advanced RAG | █████████░░ Proficient | CRAG (Corrective RAG), Self-RAG, RAG using LangGraph · Reranking and vectorless RAG (studied) · RAGAS Evaluation (in progress) |
@@ -118,6 +118,26 @@ Internship  ·  Full Time  ·  Remote  ·  Hybrid  ·  Bhopal  ·  Pan-India
 ---
 
 ## ◈ Featured Projects
+
+<details open>
+<summary><b>◉ YT Comment Analyzer — Chrome Extension for YouTube Creators</b></summary>
+
+<br/>
+
+A Chrome extension that reads up to 500 top-level comments on a video, labels them positive, neutral or negative, and shows the mood score, trends and a word cloud. An optional AI report suggests what to fix and what to make next, citing viewer comments.
+
+| Attribute | Details |
+|:---|:---|
+| **Stack** | JavaScript · Flask · LightGBM · TF-IDF · Groq · YouTube Data API · DVC · MLflow · Docker · GitHub Actions · AWS S3/ECR/EC2 |
+| **Model** | 3-class LightGBM on TF-IDF features · 0.86 macro-F1 on 9,199 held-out Reddit comments (not yet measured on YouTube) |
+| **Pipeline** | 5-stage DVC workflow — ingestion → preprocessing → training → evaluation → registration |
+| **CI** | GitHub Actions: tests → champion model promotion → Docker image push to Amazon ECR |
+| **Serving** | Rate-limited Flask + Gunicorn API on AWS EC2 (run on demand for demos) |
+| **Repository** | [![GitHub](https://img.shields.io/badge/GitHub-View%20Repo-6A0DAD?style=flat-square&logo=github)](https://github.com/25f2001821/YT-Comment-Analyzer) |
+
+<br/>
+
+</details>
 
 <details open>
 <summary><b>◉ Emotion Detection MLOps — Live, Containerized ML Service</b></summary>
@@ -284,6 +304,7 @@ Structured implementation of every major ML algorithm — from mathematical foun
 | **Agentic AI with LangGraph** | Workflows, HITL, Memory, MCP, CRAG, Self-RAG — built and deployed the BlogForge agent |
 | **GenAI using LangChain** | RAG pipelines, embeddings, agents, tool calling, LangSmith observability |
 | **Complete ML Repository** | 18 folders, 35+ algorithms implemented from scratch |
+| **Sentiment Analysis Product** | YT Comment Analyzer — Chrome extension with a LightGBM model and LLM creator report |
 | **Live Deployed Projects** | Emotion Detection MLOps (AWS EC2) · AI Video & Meeting Assistant (Streamlit) · BlogForge (Streamlit) · Laptop Price Predictor (Streamlit) · Bank System (Render) |
 
 </div>
@@ -356,6 +377,7 @@ current_focus:
     - "AI Video & Meeting Assistant — multilingual RAG app, live ✅"
     - "BlogForge — LangGraph blog-writing agent, live ✅"
     - "FastAPI for ML ✅"
+    - "YT Comment Analyzer — Chrome extension with ML sentiment + LLM report ✅"
 
   studied_recently:
     - "NeMo Guardrails — input/output rails, PII detection"
@@ -367,6 +389,7 @@ current_focus:
     - "Security notes for my projects (prompt injection, RAG poisoning, tool permissions)"
 
   next:
+    - "2027: a focus on LLM applications"
     - "Interview preparation — DSA + ML/GenAI fundamentals"
     - "An agentic project with a measured evaluation set"
     - "Fine-Tuning Transformers — GPT/BERT on HuggingFace"
